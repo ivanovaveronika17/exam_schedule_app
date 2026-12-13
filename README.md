@@ -66,12 +66,6 @@ Run the application:
 flutter run
 ```
 
-## Implementation Details
-
-The application follows a modular structure, separating data models, screens, and reusable UI components.
-
-Exam information is represented through a dedicated `Exam` model containing the subject name, examination date and time, and available rooms. The application currently uses predefined static data.
-
 ## Application Screenshots
 
 ### Home Screen
@@ -80,12 +74,17 @@ Exam information is represented through a dedicated `Exam` model containing the 
 
 ### Future Exam Details
 
-![Exam Details](screenshots/next_exam.png)
+![Future Exam Details](screenshots/next_exam.png)
 
 ### Past Exam Details
 
-![Exam Countdown](screenshots/past_exam.png)
+![Past Exam Details](screenshots/past_exam.png)
 
+## Implementation Details
+
+The application follows a modular structure, separating data models, screens, and reusable UI components.
+
+Exam information is represented through a dedicated `Exam` model containing the subject name, examination date and time, and available rooms. The application currently uses predefined static data.
 
 ## Project Context
 
@@ -94,4 +93,3 @@ Developed as part of a university laboratory exercise focused on Flutter applica
 ## Author
 
 Veronika Ivanova
-
